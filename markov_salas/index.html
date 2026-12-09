@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salas de Cómputo · Cadenas de Markov · Grupo Abejitas</title>
+<meta name="description" content="Sistema de planificación de salas de computación con cadenas de Markov. Investigación Operativa II – Equipo 1, Grupo Abejitas.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 4l40 23v46L50 96 10 73V27z' fill='%23F2A900' stroke='%234A3420' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="hero">
+  <svg class="abeja" viewBox="0 0 100 80" aria-hidden="true">
+    <g class="ala"><ellipse cx="38" cy="18" rx="17" ry="12" fill="#fff" fill-opacity=".8" stroke="#4A3420" stroke-width="2"/></g>
+    <g class="ala"><ellipse cx="60" cy="16" rx="17" ry="12" fill="#fff" fill-opacity=".8" stroke="#4A3420" stroke-width="2"/></g>
+    <ellipse cx="50" cy="46" rx="32" ry="22" fill="#FFC93C" stroke="#4A3420" stroke-width="3"/>
+    <path d="M38 26v40M52 24v44M66 28v36" stroke="#4A3420" stroke-width="7"/>
+    <circle cx="78" cy="42" r="3" fill="#4A3420"/><path d="M82 30q8-8 12-6M80 28q4-10 10-12" stroke="#4A3420" stroke-width="2" fill="none"/>
+    <path d="M18 46l-10 4" stroke="#4A3420" stroke-width="4" stroke-linecap="round"/>
+  </svg>
+  <div class="hero-in">
+    <svg class="logo" viewBox="0 0 100 100" aria-hidden="true">
+      <path d="M50 4l40 23v46L50 96 10 73V27z" fill="#FFF8E1" stroke="#4A3420" stroke-width="5"/>
+      <path d="M50 22l24 14v28L50 78 26 64V36z" fill="#F2A900" stroke="#4A3420" stroke-width="3"/>
+      <text x="50" y="59" text-anchor="middle" font-family="Fraunces,serif" font-weight="800" font-size="26" fill="#4A3420">P</text>
+    </svg>
+    <div>
+      <span class="insignia">🐝 Grupo Abejitas · Equipo 01</span>
+      <h1>Planificación de Salas de Computación</h1>
+      <p>Sistema con cadenas de Markov para saber en qué salas conviene habilitar puestos adicionales durante el turno de mayor demanda.</p>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Secciones">
+  <ul id="tabs"></ul>
+</nav>
+
+<main>
+  <section class="pagina" id="p-inicio"></section>
+  <section class="pagina" id="p-registro"></section>
+  <section class="pagina" id="p-salas"></section>
+  <section class="pagina" id="p-matriz"></section>
+  <section class="pagina" id="p-proyeccion"></section>
+  <section class="pagina" id="p-escenarios"></section>
+  <section class="pagina" id="p-demo"></section>
+  <section class="pagina" id="p-validacion"></section>
+  <section class="pagina" id="p-ayuda"></section>
+</main>
+
+<footer class="pie">
+  <div><b>Investigación Operativa II</b> · Proyecto de aplicación de cadenas de Markov · Equipo 01 (Jefatura: Mayra Toro Limachi)</div>
+  <ul>
+    <li>🐝 José Jhunior Alanoca Castillo</li>
+    <li>🐝 Milagros Libertad Virginia Bustamante Chuquimia</li>
+    <li>🐝 Limbert Franz Flores Acarapi</li>
+  </ul>
+  <p style="opacity:.7;font-size:.85rem;margin-top:14px">Datos de demostración sintéticos. Los registros se guardan solo en este navegador (localStorage).</p>
+</footer>
+<div class="toast" id="toast"></div>
+
+<script src="js/markov.js"></script>
+<script src="data/demo.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
